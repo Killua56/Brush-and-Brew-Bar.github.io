@@ -1,0 +1,105 @@
+<!DOCTYPE html>  <html lang="th">  
+<head>  
+  <meta charset="UTF-8" />  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
+  <title>Brush & Brew Bar</title>  
+  <style>  
+    body {  
+      font-family: Arial, sans-serif;  
+      margin: 0; padding: 0;  
+      background: #faf5ef;  
+      color: #333;  
+    }  
+    header {  
+      background: #6b4f4f;  
+      color: white;  
+      padding: 1.5rem;  
+      text-align: center;  
+    }  
+    header h1 {  
+      margin: 0;  
+    }  
+    nav {  
+      margin-top: 0.5rem;  
+    }  
+    nav a {  
+      color: #ffe;  
+      margin: 0 10px;  
+      text-decoration: none;  
+    }  
+    section {  
+      padding: 2rem;  
+      max-width: 800px;  
+      margin: auto;  
+    }  
+    .hero {  
+      text-align: center;  
+      padding: 3rem 1rem;  
+      background: #f3e5d8;  
+      border-radius: 10px;  
+      margin-bottom: 2rem;  
+    }  
+    .menu {  
+      display: grid;  
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));  
+      gap: 1.5rem;  
+    }  
+    .card {  
+      background: white;  
+      padding: 1rem;  
+      border-radius: 8px;  
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);  
+      text-align: center;  
+    }  
+    footer {  
+      text-align: center;  
+      padding: 1rem;  
+      background: #6b4f4f;  
+      color: white;  
+      margin-top: 2rem;  
+    }  
+  </style>  
+</head>  
+<body>  
+  <header>  
+    <h1>Brush & Brew Bar</h1>  
+    <p>จิบชา + วาดรูป + บรรยากาศชิล ๆ</p>  
+    <nav>  
+      <a href="#about">เกี่ยวกับ</a>  
+      <a href="#menu">เมนู</a>  
+      <a href="#contact">ติดต่อ</a>  
+    </nav>  
+  </header>    <section class="hero" id="about">  
+    <h2>☕ + 🎨 = ความสุข</h2>  
+    <p>ร้านที่รวมชาและศิลปะเข้าด้วยกัน คุณสามารถจิบชาร้อน ๆ หรือค็อกเทลสุดชิค แล้ววาดภาพในบรรยากาศอบอุ่น</p>  
+  </section>    <section id="menu">  
+    <h2>เมนูยอดนิยม</h2>  
+    <div class="menu">  
+      <div class="card">  
+        <h3>ชาเขียวมัทฉะ</h3>  
+        <p>รสเข้ม หอม สดชื่น</p>  
+      </div>  
+      <div class="card">  
+        <h3>ลาเต้ชาไทย</h3>  
+        <p>หอมหวานกลมกล่อม</p>  
+      </div>  
+      <div class="card">  
+        <h3>Craft Cocktail</h3>  
+        <p>สายบาร์ก็มีครบ</p>  
+      </div>  
+      <div class="card">  
+        <h3>Workshop วาดรูป</h3>  
+        <p>สร้างงานศิลป์ขณะดื่มชา</p>  
+      </div>  
+    </div>  
+  </section>    <section id="contact">  
+    <h2>ติดต่อเรา</h2>  
+    <p>📍 อ่างทอง</p>  
+    <p>📞 012-345-6789</p>  
+    <p>📧 brushbrew@example.com</p>  
+  </section>    <footer>  
+    <p>© 2025 Brush & Brew Bar</p>  
+  </footer>  
+</body>  
+</html>   
+
